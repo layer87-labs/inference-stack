@@ -4,6 +4,24 @@ This file provides context for AI coding agents working in this repository.
 
 ---
 
+## Public repository: hard rules
+
+This repository is public. Everything committed, and everything written to issues, pull
+requests, comments, commit messages and release notes, is world-readable.
+
+- Include no internal information from private projects of the owning organisation: no
+  private repository names or links, no internal hostnames, URLs or addresses, no customer
+  or tenant names, no secrets, tokens or credentials.
+- Write issues generically: describe the problem and the proposal, not where it came from.
+  Use neutral examples (`example-org/example-repo`, `user@example.com`).
+- If in doubt, leave it out. If something internal slipped in, remove it and tell a
+  maintainer; edit history on GitHub may still show it.
+- Write all text in English (code, comments, docs, commits, issues, PRs).
+- Commits carry no AI attribution: no `Co-Authored-By` trailers for tools, no session links,
+  no tool names in commit messages or PR bodies.
+- Branches are named descriptively (`feat/...`, `fix/...`, `docs/...`, `chore/...`). Use
+  Conventional Commits; a breaking change is marked with `!`. Never force-push shared branches.
+
 ## Project Overview
 
 `inference-stack` is a Go HTTP reverse-proxy router that unifies CPU-based AI inference backends behind a single OpenAI-compatible API:
